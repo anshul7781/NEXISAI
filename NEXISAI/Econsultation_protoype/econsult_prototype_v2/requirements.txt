@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+nltk
+yake
+wordcloud
+jinja2
+python-multipart
